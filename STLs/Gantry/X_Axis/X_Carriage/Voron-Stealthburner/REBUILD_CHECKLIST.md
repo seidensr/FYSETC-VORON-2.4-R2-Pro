@@ -1,4 +1,4 @@
-# Stealthburner – Neuaufbau-Checkliste (r2, Revo Voron HFX)
+﻿# Stealthburner – Neuaufbau-Checkliste (r2, Revo Voron HFX)
 
 Vorlage: Stealthburner-Repo Tag `r2`, Fork `seidensr/FYSETC-VORON-2.4-R2-Pro`, Branch `r2-stealthburner-fystec-voron2.4r2pro`.
 Drucker: FYSETC Voron 2.4 R2 Pro (direct drive, ECAS04, Z-Tap – kein Hall-Mount, kein Akzelerometer).
@@ -42,7 +42,7 @@ Drucker: FYSETC Voron 2.4 R2 Pro (direct drive, ECAS04, Z-Tap – kein Hall-Moun
 - [ ] `SB_5015_Cutting_Tool_A.stl` / `SB_5015_Cutting_Tool_B.stl` – zum Herausziehen des 5015-Heatsets
 
 ## Montage-/Druckhinweise
-- [ ] ☑ Alle Teile aus diesem Repo drucken (keine wiederverwendeten Originalteile)
+- [ ] Alle Teile aus diesem Repo drucken (keine wiederverwendeten Originalteile)
 - [ ] Clockwork2.5 (CW2.5) – **nicht** Clockwork2 (cw1/cw2-Teile aus dem alten Stand)
 - [ ] Nomenklatur prüfen: `[a]` = accent, `[o]` = opaque, `[c]` = clear
 - [ ] 3-Loch-Chain-Anchor (X-Achse) verwenden – **nicht** die 2-Loch-Variante
@@ -54,3 +54,4 @@ Drucker: FYSETC Voron 2.4 R2 Pro (direct drive, ECAS04, Z-Tap – kein Hall-Moun
 - Legende für `Chain_Anchor_3_Hole_X.STL` aus dem Fork (nicht aus diesem Stealthburner-Repo)
 - `Firmware & OS/SB_CAN/readme.md` im Fork ist ein Case-Collision-Paar (nicht angefasst) – falls aktiv
 - Optional: README im Stealthburner-Ordner an Clockwork2.5 + ECAS04 anpassen
+
